@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teja's Portfolio</title>
+  <style>
+   
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: black;
+    }
+
+    
+    header {
+      background: linear-gradient(to right, #6a11cb , #2575fc);
+      color: white;
+      padding: 50px 0;
+      text-align: center;
+    }
+
+     header h1{
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    header p{
+      font-size: 1.2em;
+    }
+
+    
+   nav {
+      display: flex;
+      justify-content: center;
+      background:#222c38;
+    }
+
+    nav a{
+      color: white;
+      padding: 15px 25px;
+      display: inline-block;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background: #6a11cb;
+      transform:scale(1.05);
+    }
+
+    
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2.5em;
+      color: #2575fc;
+    }
+
+   
+    .about p {
+      text-align: center;
+      font-size: 1.1em;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: white;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .project-card:hover {
+      transform: scale(1.02);
+       background: linear-gradient(to right,  #2575fc, #6a11cb);
+    }
+
+    .project-card h3 {
+      margin-bottom: 10px;
+      color: #6a11cb;
+    }
+
+    
+    .contact form {
+      display: flex;
+      flex-direction: column;
+      margin-bottom:20px;
+      max-width: 500px;
+      margin: auto;
+    }
+
+    .contact input, .contact textarea {
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1em;
+    }
+
+    .contact button {
+      padding: 10px;
+      background: #2575fc;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact button:hover {
+      background: #6a11cb;
+      transform: scale(1.02);
+    }
+
+   
+    footer {
+      text-align: center;
+      padding: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+      background: #f4f4f9;
+      color: black
+      max-width:10px;
+      border-radius: 20px;
+    }
+  footer:hover{
+    background: linear-gradient(to right,  #2575fc, #6a11cb);
+    transform:scale(1.02);
+  }
+  .foot {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+  
+
+    
+  .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .technical {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+      transition: transform 0.3s;
+    }
+
+    .technical:hover {
+      transform: scale(1.02);
+       background: linear-gradient(to right,  #2575fc, #6a11cb);
+    }
+
+    .technical h3 {
+      margin-bottom: 10px;
+      color: #6a11cb;
+    }
+  .link{
+    display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    
+    }
+
+    .link a{
+      color: black;
+      padding: 9px 9px;
+      display: flex;
+      justify-context:center;
+      border-radius: 10px;
+      transition: 0.3s;
+      color: #6a11cb;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+      
+    }
+
+    .link a:hover {
+      background:linear-gradient(to right,  #2575fc, #6a11cb); ;
+      transform:scale(1.05);
+      background: linear-gradient(to right,  #2575fc, #6a11cb);
+    }
+  
+
+  </style>
+</head>
+<body>
+
+  
+  <header>
+    <h1>Teja Shsomu</h1>
+    <p>Web Developer | Programmer | Designer</p>
+  </header>
+
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm Teja, a passionate web developer with skills in HTML, CSS, PYTHON,C# and modern web design. I enjoy creating clean and responsive websites that provide great user experiences.</p>
+  </section>
+  <nav>
+    <a href="#skills">SKILLS</a>
+    <a href="#education">EDUCATION</a>
+  </nav>
+  
+
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A modern and responsive personal portfolio website built with HTML, CSS</p>
+      </div>
+      <div class="project-card">
+        <h3>Calculator</h3>
+        <p>A simple calculator application to calculate the numbers using python and css.</p>
+      </div>
+      
+    </div>
+  </section>
+  
+  <section id="education">
+    <h2>Education</h2>
+    <div class="project">
+      <div class="project-card">
+        <h3>10th CLASS</h3>
+        <p>Iam Studied at E.V.M.M.HIGH SCHOOL up to 10th class i scored in 74%</p>
+      </div>
+      <div class="project-card">
+        <h3>DIPLOMA</h3>
+        <p>Iam Still studing on Dipoloma Now Iam Diploma First Year in Smt.B.Seetha polytechnic in Computer Engineering</p>
+      </div>
+      
+    </div>
+  </section>
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="technical">
+      <h3>Techincal Skills</h3>
+      <ul>
+        <li>C# LANGUAGE</li>
+        <li>PYTHON</li>
+        <li>HTML</li>
+        <li>CSS</li>
+      </ul>
+    </div>
+    
+  </section>
+
+  
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+   
+ 
+  <section id="link" class="link">
+      <h2>Link</h2>
+        <a href="mailto:tejashsomu41@email.com">GMAIL</a>  
+        <a href="https://www.instagram.com/l3cky_001?igsh=MW5qa20zZTBhaXR3aQ==">INSTAGRAM</a>
+       
+  </section>
+     
+   
+  <footer><div id="foot">
+    <p>&copy;2025 Teja Shsomu. All Rights Reserved.</p></div>
+  </footer>
+
+</body>
+  
+    
+    
+</html>
